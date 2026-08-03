@@ -25,7 +25,7 @@ Then open the URL shown in your terminal (typically `http://localhost:8501`).
 
 ## Usage
 
-1. Adjust **Heart Rate**, **Systolic BP**, and **SpO₂** sliders in the sidebar.
+1. Enter the **Heart Rate**, **Systolic BP**, and **SpO₂** in input.
 2. Review the **Risk Category**, **Risk Score**, and **Reasons / System Rationale** in the main panel.
 3. Click any **Verification Panel** button to load a preset patient profile (healthy, high-risk, and intermediate cases).
 
